@@ -1,0 +1,2 @@
+# Manifest-
+my-trading-project
